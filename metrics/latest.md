@@ -1,7 +1,7 @@
 # Weekly contribution metrics
 
 **Repository:** `meunier-jc/authentic-fluency`  
-**Period:** `2026-11-16T19:56:59Z` → `2026-11-23T19:56:59Z`
+**Period:** `2026-11-23T20:56:36Z` → `2026-11-30T20:56:36Z`
 
 This report contains aggregate project-level indicators. It is intended to improve onboarding and maintainer capacity, not to rank individual contributors.
 
