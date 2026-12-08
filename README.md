@@ -99,9 +99,9 @@ CIP v5.2 is the active canonical version. Earlier versions are retained in [`arc
 
 | Path | Status | Purpose |
 |---|---|---|
-| [`CIP-v5.2-integral-en.md`](./CIP-v5.2-integral-en.md) | Active / canonical | Full framework text in English. |
+| [`CIP-v5.2-integral-en.md`](./CIP-v5.2-integral-en.md) | Active English version | Full framework text in English. |
 | [`CIP-Core-v5.2-en.md`](./CIP-Core-v5.2-en.md) | Active / canonical | Compact activation text in English. |
-| [`CIP-v5.2-integrale-fr.md`](./CIP-v5.2-integrale-fr.md) | Active translation | Full framework text in French. |
+| [`CIP-v5.2-integrale-fr.md`](./CIP-v5.2-integrale-fr.md) | Active / interpretative reference | French full text; takes precedence in case of interpretative divergence. |
 | [`CIP-Core-v5.2-fr.md`](./CIP-Core-v5.2-fr.md) | Active translation | Compact activation text in French. |
 | [`qualitative-fluency-law.md`](./qualitative-fluency-law.md) | Active | Foundational qualitative-fluency axiom. |
 | [`docs/en/README.md`](./docs/en/README.md) | Active | English technical documentation index. |
@@ -124,7 +124,7 @@ Before adding or translating documentation, read the [English CI/CD integration 
 
 ### Run the audit locally
 
-Prerequisites: Git and Bash. The optional assisted stage additionally requires `curl`, `jq`, an endpoint and an API key. Never commit API keys or generated audit output unless explicitly required.
+Prerequisites: Git, Bash and Python 3 (`python3`). The optional assisted stage additionally requires `curl`, `jq`, an endpoint and an API key. Never commit API keys or generated audit output unless explicitly required.
 
 For a comparison between two explicit revisions:
 
@@ -188,7 +188,7 @@ A machine-readable [`CITATION.cff`](./CITATION.cff) file is provided at the repo
 
 ## Language policy
 
-The public and technical layer is maintained in English. French source documents and audit records are preserved under [`docs/fr/`](./docs/fr/). Translations are stored as separate files and must clearly identify their language and source version; they are not presented as originals.
+The public and technical layer is maintained in English. This access-language policy does not determine interpretative authority: the French full text `CIP-v5.2-integrale-fr.md` takes precedence in case of interpretative divergence, as stated in `CHANGELOG.md` and `docs/STRUCTURE.md`. French source documents and audit records are preserved under [`docs/fr/`](./docs/fr/). Translations are stored as separate files and must clearly identify their language and source version; they are not presented as originals.
 
 For the complete policy, see [`docs/STRUCTURE.md`](./docs/STRUCTURE.md).
 

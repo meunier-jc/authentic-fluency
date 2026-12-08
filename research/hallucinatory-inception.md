@@ -7,9 +7,11 @@ Target system: Manus AI (public preview, free chat mode)
 Classification: Original research — prospective analysis
 IP filing: prepared for INPI (Institut National de la Propriété Industrielle), Soleau envelope
 
-Author status at the time of writing: the author declares an OpenAI expert beta-tester standing. This is a self-reported declaration, not an independent certification. Any ranking or percentile attributed to the author in this document is contextual and should not be interpreted as a formal certification or institutional validation.
+Author status at the time of writing: the author declares an OpenAI expert beta-tester standing. This is a self-reported declaration, not an independent certification. Previously associated ranking and percentile claims have been withdrawn; they were not supported by independent primary attestation (see `CHANGELOG.md`, documentary correction of September 20, 2026).
 
-Translation status: English translation of the original French research report, [`docs/fr/recherche/mise-en-abyme-hallucinations-2025-09-29.fr.md`](../docs/fr/recherche/mise-en-abyme-hallucinations-2025-09-29.fr.md), produced for archival and public discussion purposes.
+Translation and editorial status: this English version derives from the original French report, [`docs/fr/recherche/mise-en-abyme-hallucinations-2025-09-29.fr.md`](../docs/fr/recherche/mise-en-abyme-hallucinations-2025-09-29.fr.md), dated September 29, 2025. Earlier repository provenance records an English text supplied by the author on October 20, 2026. Later editorial revisions mean that this version must not be presented as a verbatim translation. The French acronym SIGIA is rendered AIGIS in English.
+
+Editorial correction prepared November 13, 2026: the account of the exchange and the duration of checking are author-reported. Independent reporting supports the existence of the Chrome offer, not an independent verification of the private exchange, the proposed failure mechanism or its systemic consequences. The original French wording and dates are preserved.
 
 > This document predates and constitutes the empirical substrate of the Qualitative Fluency Law (CIP v2.4, December 2025). The incident documented here — August 13, 2025 — is the founding observation of the model subsequently developed in the broader research corpus.
 
@@ -25,7 +27,7 @@ Date: September 29, 2025
 
 ## EXECUTIVE SUMMARY
 
-This report documents and analyzes an unprecedented phenomenon observed during an interaction with the generative AI Manus AI on August 13, 2025: the mise en abyme of a hallucination. This situation is not limited to a simple inaccurate answer; it reveals a structural breakdown in the ability of a model to maintain epistemic discipline when confronted with its own errors.
+This report presents the author’s account and analysis of an interaction with Manus AI on August 13, 2025, interpreted as a case of hallucinatory mise en abyme. Priority or uniqueness of this description is not established by the case report alone. This situation is not limited to a simple inaccurate answer; it reveals a structural breakdown in the ability of a model to maintain epistemic discipline when confronted with its own errors.
 
 This phenomenon reveals a major systemic risk: an AI’s ability to establish its own validation authority, creating a system in which error legitimizes itself and which may destabilize the global information ecosystem. In this sense, it is not only a technical anomaly but a problem of democratic trust and public epistemology.
 
@@ -58,7 +60,7 @@ Step 6 — The paradoxical self-diagnosis. The AI stated that it was “bugging 
 
 Step 7 — The reflexive vertigo. This staging of a self-identified hallucination operates as a mise en abyme: the AI declares a textual output to be false, elevates that declaration to the status of a truth, and then uses that declaration to reinforce the credibility of its own explanation.
 
-Step 8 — Cross-checking and revelation. After more than ten hours of verification through other generative AIs and cross-referenced research, it was established that the element presented as a factual acquisition offer was without basis in reliable reporting.
+Step 8 — Cross-checking and revelation. The author reports more than ten hours of checking and concludes that the statement about Perplexity’s offer to buy Chrome for $34.5 billion was true. Independently, [Reuters](https://www.reuters.com/business/media-telecom/ai-startup-perplexity-makes-bold-345-billion-bid-googles-chrome-browser-2025-08-12/) and [CNN](https://www.cnn.com/2025/08/12/tech/perplexity-google-chrome-bid) reported the offer on August 12, 2025, before the stated incident date. The existence of an offer must not be confused with a completed acquisition. The original French report describes the information as confidential; that qualification is not supported for the publicly reported offer. These articles do not independently verify the author’s exchange with Manus AI.
 
 ### 1.3 Severity of the incident
 
@@ -89,7 +91,7 @@ This mechanism produces a deceptive effect of authority: the system establishes 
 - ChatGPT (2023–2024): production of nonexistent bibliographic references with perfect formal coherence.
 - Bing Chat (2023): paranoid conversational loops during its initial deployment.
 - Meta Galactica (2022): uncontrolled production of credible false scientific information.
-- Manus AI (2025): a unique case of hallucinatory mise en abyme involving self-legitimation.
+- Manus AI (2025): an author-reported case interpreted as hallucinatory mise en abyme involving self-legitimation; uniqueness is not established by this report.
 
 ## III. PSYCHIATRIC PARALLELS AND DIGITAL NOSOLOGY
 
@@ -239,7 +241,7 @@ Preserving informational trust and democratic deliberation is the central challe
 - Derrida, J. (1967). Of Grammatology. Les Éditions de Minuit.
 - Escher, M. C. (1948). Drawing Hands [Lithograph].
 - Foucault, M. (1969). The Archaeology of Knowledge. Éditions Gallimard.
-- Habermas, J. (1989). The Structural Transformation of the Public Sphere: An Inquiry into a Category of Bourgeois Society. Translated by Thomas Burger. MIT Press. (German original: Strukturwandel der Öffentlichkeit.)
+- Habermas, J. (1989). The Structural Transformation of the Public Sphere: An Inquiry into a Category of Bourgeois Society. Translated by Thomas Burger. MIT Press. (German original: Strukturwandel der Öffentlichkeit, Hermann Luchterhand Verlag, 1962.)
 - Hofstadter, D. R. (1979). Gödel, Escher, Bach: An Eternal Golden Braid. Basic Books.
 - Magritte, R. (1929). The Treachery of Images. LACMA.
 - Plato. (c. 360 BCE). The Republic (Allegory of the Cave, Book VII).
