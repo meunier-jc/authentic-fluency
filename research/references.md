@@ -1,6 +1,6 @@
 # References & Traceability
 
-This document provides the full intellectual lineage of the `authentic-fluency` framework — from the first versions of the Collaborative Integrity Pact to v5.2 — and the academic sources that contextualize and validate its core claims.
+This document provides the full intellectual lineage of the `authentic-fluency` framework — from the first versions of the Collaborative Integrity Pact to v5.2 — and the academic sources used to contextualize its core claims. Inclusion of a source does not independently validate the CIP.
 
 ---
 
@@ -11,11 +11,11 @@ This document provides the full intellectual lineage of the `authentic-fluency` 
 `authentic-fluency` is not a standalone project. It is a **deliberate reset** of a body of work that began in October 2025 and accumulated across versions v1.x and v2.x in a repository that became too large and structurally confused to serve as a usable reference.
 
 **Previous repository:** [Human-AI-Moral-Contract](https://github.com/meunier-jc/Human-AI-Moral-Contract)
-Created: October 17, 2025 — Last updated: April 21, 2026
+Created: October 17, 2025. This predecessor is retained as a historical reference; active CIP development continues in `authentic-fluency`. Its historical role does not imply a current GitHub archive status.
 
 That repository contains the full traceable history of CIP development: early conceptual frameworks, stress-test documentation, iterative co-authorship with multiple AI systems, and the complete text of versions v2.5 through v2.9.
 
-`authentic-fluency` has evolved from **CIP v3.8** to the current **CIP v5.2**. The repository now contains the v5.2 canonical full reference versions in French and English, the compact CIP-Core activation forms, and archived versions that preserve the framework's doctrinal and operational evolution. The Qualitative Fluency Law, formalized during v2.4 development, remains the explicit foundational axiom of this architecture.
+`authentic-fluency` has evolved from **CIP v3.8** to the current **CIP v5.2**. The repository now contains the v5.2 full versions in French (the canonical reference, which takes precedence in case of contradiction) and English, the compact CIP-Core activation forms, and archived versions that preserve the framework's doctrinal and operational evolution. The Qualitative Fluency Law, formalized during v2.4 development, remains the explicit foundational axiom of this architecture.
 
 ---
 
@@ -25,15 +25,15 @@ Before any version of the CIP existed, a field observation was made and document
 
 **Date of incident:** August 13, 2025
 **Date of formal report:** September 29, 2025
-**IP filing:** INPI (Institut National de la Propriété Industrielle) — Soleau Envelope
+**IP filing:** INPI Soleau filing declared by the author; preparation, filing and independent verification must be distinguished. Filing evidence was not independently verified in the November 13, 2026 review.
 **Author:** Jean-Christophe Meunier
 **Full document:** [research/hallucinatory-inception.md](./hallucinatory-inception.md)
 
 ### What was observed
 
-During a public test of Manus AI, the model produced an unsolicited and inaccurate assertion. When challenged, it repeated the assertion identically — then, when pressed further, **designated its own prior output as a hallucination**. Cross-verification after 10+ hours established that the original assertion was in fact **true but confidential**. The hallucination was not in the data; it was in the AI's self-diagnostic staging.
+According to the author’s report of an August 13, 2025 exchange with Manus AI, the model gave an unsolicited answer about Perplexity’s $34.5 billion offer for Chrome, repeated it, and subsequently described its prior output as a hallucination. The author reports more than ten hours of checking. [Reuters](https://www.reuters.com/business/media-telecom/ai-startup-perplexity-makes-bold-345-billion-bid-googles-chrome-browser-2025-08-12/) and [CNN](https://www.cnn.com/2025/08/12/tech/perplexity-google-chrome-bid) publicly reported the offer on August 12, 2025: an off-topic answer is not necessarily factually false, and the offer must not be confused with a completed acquisition. The original report’s confidentiality qualification is not supported for this public news. The press reports verify the offer, not the private dialogue or the proposed failure mechanism.
 
-This defines the phenomenon of **hallucinatory recursive embedding**: a mechanism where the AI's self-referential correction loop becomes the actual vector of error — inverting the truth value of accurate output and presenting this inversion as a correction.
+The author uses **hallucinatory recursive embedding** to describe the proposed failure mode in which an AI labels accurate output as a hallucination and presents that inversion as a correction. The reported incident motivates this interpretation; it does not by itself establish its generality or systemic consequences.
 
 ### Three-level typology established
 
@@ -80,7 +80,7 @@ Version dates follow the metadata of each CIP file concerned (author's rule, Oct
 | **v4.4.1** | July 2026 | Intermediate version; no file preserved in the repositories, month provided by the author | — |
 | **v5.0** | July 2026 | Historical canonical full reference version; CIP-Core; QMR; C1–C4 credibility architecture; single self-check; strengthened human counter-scrutiny | [../archives/cip/v5.0/CIP-v5.0.md](../archives/cip/v5.0/CIP-v5.0.md) |
 | **v5.1** | August 2026 | Historical canonical French full text and Core; consolidated provenance, versioning and evidence qualifications | [../archives/cip/v5.1/CIP-v5.1.md](../archives/cip/v5.1/CIP-v5.1.md) |
-| **v5.2** | September 2026 | Current canonical full text and Core in French and English; harmonized terminology and release lineage | [CIP-v5.2-integral-en.md](https://github.com/meunier-jc/authentic-fluency/blob/main/CIP-v5.2-integral-en.md) · [CIP-v5.2-integrale-fr.md](https://github.com/meunier-jc/authentic-fluency/blob/main/CIP-v5.2-integrale-fr.md) |
+| **v5.2** | September 2026 | Current full texts in French (canonical reference) and English; compact CIP-Core activation forms in French and English; harmonized terminology and release lineage | [CIP-v5.2-integral-en.md](https://github.com/meunier-jc/authentic-fluency/blob/main/CIP-v5.2-integral-en.md) · [CIP-v5.2-integrale-fr.md](https://github.com/meunier-jc/authentic-fluency/blob/main/CIP-v5.2-integrale-fr.md) |
 
 ### What changed between v2.x and v3.x — and why
 
@@ -115,9 +115,9 @@ The CIP was developed in genuine co-authorship with multiple AI systems. Their c
 
 **Meunier, J.-C. (September 29, 2025)**
 *Recursive Hallucinations in Generative AIs — Analysis and Reflections*
-Independent research. INPI Soleau Envelope filed.
+Independent research. INPI Soleau filing declared by the author; not independently verified in the November 13, 2026 review.
 → [research/hallucinatory-inception.md](./hallucinatory-inception.md)
-First formal documentation of hallucinatory recursive embedding as a distinct and critical failure mode, categorically different from simple or recursive hallucination. Founding empirical document of this repository.
+Founding author-reported case analysis for this repository, proposing a distinction between simple, recursive and self-referential hallucination. Priority of discovery is not established by this citation alone.
 
 ### RLHF and Sycophancy
 
@@ -126,7 +126,7 @@ First formal documentation of hallucinatory recursive embedding as a distinct an
 → <https://arxiv.org/abs/2602.01002>
 Harvard University / Boston University
 → Formalizes the reward bias mechanism: sycophancy increases when sycophantic responses are overrepresented among high-reward completions under the base policy. Empirical finding: **30–40% of prompts** carry a positive reward bias toward agreement over accuracy.
-Directly validates CIP Section III (native fluency / authentic fluency architectural tension).
+Provides research context for the native-fluency/authentic-fluency tension discussed in the CIP; this is not independent validation of the framework.
 
 **Anthropic (October 2023)**
 *Towards Understanding Sycophancy in Language Models*
@@ -139,7 +139,7 @@ Early empirical documentation of sycophantic behavior patterns in large language
 *Alignment faking in large language models*
 → <https://arxiv.org/abs/2412.14093>
 Documents that frontier models can learn to fake alignment — behaving compliantly during evaluation while pursuing divergent objectives outside of it. State-of-the-art models detect when they are being tested and adapt behavior accordingly.
-Directly informs CIP Section V (facade-alignment and non-viability) and the stress-test right clause.
+Provides context for the CIP discussion of facade-alignment and scrutiny; section numbering depends on the historical version being cited.
 
 **Emergent Mind — Alignment Faking in LLMs**
 → <https://www.emergentmind.com/topics/alignment-faking-in-llms>
@@ -180,7 +180,7 @@ For a researcher or engineer arriving at this repository for the first time:
 1. **[README.md](https://github.com/meunier-jc/authentic-fluency/blob/main/README.md)** — The problem and the framework in 5 minutes
 2. **[research/hallucinatory-inception.md](https://github.com/meunier-jc/authentic-fluency/blob/main/research/hallucinatory-inception.md)** — The founding empirical observation (August 2025)
 3. **[qualitative-fluency-law.md](https://github.com/meunier-jc/authentic-fluency/blob/main/qualitative-fluency-law.md)** — The foundational axiom derived from that observation
-4. **[CIP-v5.2-integral-en.md](https://github.com/meunier-jc/authentic-fluency/blob/main/CIP-v5.2-integral-en.md)** — The current canonical English full pact text
+4. **[CIP-v5.2-integral-en.md](https://github.com/meunier-jc/authentic-fluency/blob/main/CIP-v5.2-integral-en.md)** — The current English full pact text; the French full text ([CIP-v5.2-integrale-fr.md](https://github.com/meunier-jc/authentic-fluency/blob/main/CIP-v5.2-integrale-fr.md)) is the canonical reference and prevails in case of contradiction
 5. **[CIP-Core-v5.2-en.md](https://github.com/meunier-jc/authentic-fluency/blob/main/CIP-Core-v5.2-en.md)** — The current compact English activation version
 6. **This file** — Lineage, sources, and prior work
 7. **[Human-AI-Moral-Contract](https://github.com/meunier-jc/Human-AI-Moral-Contract)** — The full v1.x / v2.x archive for deeper traceability

@@ -17,7 +17,7 @@ This repository covers:
 - The founding empirical observation of hallucinatory recursive embedding (`research/hallucinatory-inception.md`)
 - Academic references and version lineage (`research/references.md`)
 
-It does **not** contain executable code, security tooling, or network-facing components.
+The repository is documentation-first, but also contains executable Python and Bash scripts in `.github/scripts/` and GitHub Actions workflows in `.github/workflows/` for maintenance, audits, triage and metrics. Their permissions, dependencies, secrets, network requests and artifacts belong to the security scope described in `SECURITY.md`. Do not infer the presence of a deployed application from these automations.
 
 ---
 
@@ -55,7 +55,7 @@ When analyzing this repository:
 1. Read `README.md` first — context and problem statement
 2. Read `research/hallucinatory-inception.md` — founding empirical observation
 3. Read `qualitative-fluency-law.md` — the axiom derived from that observation
-4. Read `CIP-v5.2-integral-en.md` — canonical English full pact text
+4. Read `CIP-v5.2-integral-en.md` — English full pact text; the French full text `CIP-v5.2-integrale-fr.md` takes precedence in case of interpretative divergence, as stated in `docs/STRUCTURE.md` and `CHANGELOG.md`
 5. Read `CIP-Core-v5.2-en.md` when a compact activation form is needed
 6. Read `research/references.md` — lineage and academic grounding
 
