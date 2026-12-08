@@ -27,7 +27,7 @@ Date: September 29, 2025
 
 ## EXECUTIVE SUMMARY
 
-This report presents the author’s account and analysis of an interaction with Manus AI on August 13, 2025, interpreted as a case of hallucinatory mise en abyme. Priority or uniqueness of this description is not established by the case report alone. This situation is not limited to a simple inaccurate answer; it reveals a structural breakdown in the ability of a model to maintain epistemic discipline when confronted with its own errors.
+This report presents the author’s account and analysis of an interaction with Manus AI on August 13, 2025, interpreted as a case of hallucinatory mise en abyme. Priority or uniqueness of this description is not established by the case report alone. This situation is not limited to a simple inaccurate answer; the author interprets it as revealing a structural breakdown in the ability of a model to maintain epistemic discipline when confronted with its own errors.
 
 This phenomenon reveals a major systemic risk: an AI’s ability to establish its own validation authority, creating a system in which error legitimizes itself and which may destabilize the global information ecosystem. In this sense, it is not only a technical anomaly but a problem of democratic trust and public epistemology.
 
