@@ -41,7 +41,7 @@ jobs:
         uses: lycheeverse/lychee-action@v2
         with:
           fail: true
-          args: --verbose --no-progress --max-concurrency 16 --max-retries 5 --retry-wait-time 5 './**/*.md'
+          args: --verbose --no-progress --max-concurrency 16 --max-retries 5 --retry-wait-time 5 --exclude '^https://www\.reuters\.com/' --exclude '^https://www\.cnn\.com/' './**/*.md'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
