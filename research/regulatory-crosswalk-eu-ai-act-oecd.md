@@ -3,12 +3,14 @@
 **Status:** C3 research crosswalk. Requires independent legal and policy review.
 
 > **Erratum 2026-10-20:** the document header and the Research Notes previously used the retired pre-v5.0 reliability scale (N1–N4) to self-qualify ("Status: N3 research crosswalk", "N1/N2/N3 candidate"). These four mentions have been aligned with the C1–C4 credibility scale introduced in v5.0 and documented in the "Key Changes from v3.8 → v5.2" table of this document. No other content was altered.
+>
+> **Erratum 2026-12-08:** the Source Baseline no longer describes the English full text as canonical. The French full text is the canonical reference and prevails in case of contradiction with the English full text. No other content was altered.
 
 **Purpose:** Identify where CIP v5.2 research claims appear adjacent to public AI governance frameworks, and where they do not. This is not a compliance checklist, legal opinion, conformity assessment, certification method, or audit tool.
 
 ## Source Baseline
 
-- CIP v5.2: [`CIP-v5.2-integral-en.md`](../CIP-v5.2-integral-en.md) (canonical English full reference version) + [`CIP-Core-v5.2-en.md`](../CIP-Core-v5.2-en.md) (compact English activation form). The French canonical versions are [`CIP-v5.2-integrale-fr.md`](../CIP-v5.2-integrale-fr.md) and [`CIP-Core-v5.2-fr.md`](../CIP-Core-v5.2-fr.md).
+- CIP v5.2: [`CIP-v5.2-integral-en.md`](../CIP-v5.2-integral-en.md) (English full version) + [`CIP-Core-v5.2-en.md`](../CIP-Core-v5.2-en.md) (compact English activation form). The French full text [`CIP-v5.2-integrale-fr.md`](../CIP-v5.2-integrale-fr.md) is the canonical reference and takes precedence in case of contradiction; the compact French activation form is [`CIP-Core-v5.2-fr.md`](../CIP-Core-v5.2-fr.md).
 - EU AI Act: Regulation (EU) 2024/1689, official EUR-Lex text: <https://eur-lex.europa.eu/eli/reg/2024/1689/oj>
 - OECD AI Principles overview: <https://oecd.ai/en/ai-principles>
 

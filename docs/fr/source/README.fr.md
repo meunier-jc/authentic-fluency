@@ -44,9 +44,9 @@ Le **Collaborative Integrity Pact (CIP) v5.2** est un cadre opérationnel de co-
 
 | Fichier | Description |
 |---------|-------------|
-| `CIP-v5.2-integrale-fr.md` | **Version intégrale canonique** (français) — Texte complet, doctrine, architecture, addendum opérationnel |
+| `CIP-v5.2-integrale-fr.md` | **Version intégrale canonique** (français) — Référence canonique, prévaut en cas de contradiction avec la version anglaise — Texte complet, doctrine, architecture, addendum opérationnel |
 | `CIP-Core-v5.2-fr.md` | **Version compacte d'activation** (français) — Pour usage direct en interaction |
-| `CIP-v5.2-integral-en.md` | **Canonical full version** (English) |
+| `CIP-v5.2-integral-en.md` | **Full version** (English) — Version anglaise ; la version française prévaut en cas de contradiction |
 | `CIP-Core-v5.2-en.md` | **Compact activation text** (English) |
 | `CHANGELOG.md` | Historique complet des versions — v2.6.3 → v5.2 |
 | `archives/cip/v5.1/CIP-v5.1.md` | Version précédente v5.1 (archivée) |
@@ -131,5 +131,7 @@ L'IA et l'humain activent le pacte par consentement mutuel.
 ---
 
 > **Erratum du 2026-10-20 :** le bloc BibTeX citait précédemment « CIP v5.1 » (août 2026) et la ligne de clôture mentionnait « Version intégrale canonique CIP v5.1 — Août 2026 » ; ces éléments ont été alignés sur la version v5.2 (septembre 2026) déjà déclarée par le titre et l'en-tête de ce document. Titre et formulation d'origine du document source par ailleurs conservés.
+>
+> **Erratum du 2026-12-08 :** dans le tableau des fichiers, la version intégrale anglaise n'est plus qualifiée de « Canonical full version ». La version intégrale française (`CIP-v5.2-integrale-fr.md`) est la référence canonique et prévaut en cas de contradiction avec la version anglaise. Reste du document inchangé.
 
 ### Version intégrale canonique CIP v5.2 — Septembre 2026 — Open Source — meunier-jc/authentic-fluency

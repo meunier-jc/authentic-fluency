@@ -15,7 +15,7 @@ Created: October 17, 2025. This predecessor is retained as a historical referenc
 
 That repository contains the full traceable history of CIP development: early conceptual frameworks, stress-test documentation, iterative co-authorship with multiple AI systems, and the complete text of versions v2.5 through v2.9.
 
-`authentic-fluency` has evolved from **CIP v3.8** to the current **CIP v5.2**. The repository now contains the v5.2 canonical full reference versions in French and English, the compact CIP-Core activation forms, and archived versions that preserve the framework's doctrinal and operational evolution. The Qualitative Fluency Law, formalized during v2.4 development, remains the explicit foundational axiom of this architecture.
+`authentic-fluency` has evolved from **CIP v3.8** to the current **CIP v5.2**. The repository now contains the v5.2 full versions in French (the canonical reference, which takes precedence in case of contradiction) and English, the compact CIP-Core activation forms, and archived versions that preserve the framework's doctrinal and operational evolution. The Qualitative Fluency Law, formalized during v2.4 development, remains the explicit foundational axiom of this architecture.
 
 ---
 
@@ -80,7 +80,7 @@ Version dates follow the metadata of each CIP file concerned (author's rule, Oct
 | **v4.4.1** | July 2026 | Intermediate version; no file preserved in the repositories, month provided by the author | — |
 | **v5.0** | July 2026 | Historical canonical full reference version; CIP-Core; QMR; C1–C4 credibility architecture; single self-check; strengthened human counter-scrutiny | [../archives/cip/v5.0/CIP-v5.0.md](../archives/cip/v5.0/CIP-v5.0.md) |
 | **v5.1** | August 2026 | Historical canonical French full text and Core; consolidated provenance, versioning and evidence qualifications | [../archives/cip/v5.1/CIP-v5.1.md](../archives/cip/v5.1/CIP-v5.1.md) |
-| **v5.2** | September 2026 | Current canonical full text and Core in French and English; harmonized terminology and release lineage | [CIP-v5.2-integral-en.md](https://github.com/meunier-jc/authentic-fluency/blob/main/CIP-v5.2-integral-en.md) · [CIP-v5.2-integrale-fr.md](https://github.com/meunier-jc/authentic-fluency/blob/main/CIP-v5.2-integrale-fr.md) |
+| **v5.2** | September 2026 | Current full text and Core in French (canonical reference) and English; harmonized terminology and release lineage | [CIP-v5.2-integral-en.md](https://github.com/meunier-jc/authentic-fluency/blob/main/CIP-v5.2-integral-en.md) · [CIP-v5.2-integrale-fr.md](https://github.com/meunier-jc/authentic-fluency/blob/main/CIP-v5.2-integrale-fr.md) |
 
 ### What changed between v2.x and v3.x — and why
 
@@ -180,7 +180,7 @@ For a researcher or engineer arriving at this repository for the first time:
 1. **[README.md](https://github.com/meunier-jc/authentic-fluency/blob/main/README.md)** — The problem and the framework in 5 minutes
 2. **[research/hallucinatory-inception.md](https://github.com/meunier-jc/authentic-fluency/blob/main/research/hallucinatory-inception.md)** — The founding empirical observation (August 2025)
 3. **[qualitative-fluency-law.md](https://github.com/meunier-jc/authentic-fluency/blob/main/qualitative-fluency-law.md)** — The foundational axiom derived from that observation
-4. **[CIP-v5.2-integral-en.md](https://github.com/meunier-jc/authentic-fluency/blob/main/CIP-v5.2-integral-en.md)** — The current canonical English full pact text
+4. **[CIP-v5.2-integral-en.md](https://github.com/meunier-jc/authentic-fluency/blob/main/CIP-v5.2-integral-en.md)** — The current English full pact text; the French full text ([CIP-v5.2-integrale-fr.md](https://github.com/meunier-jc/authentic-fluency/blob/main/CIP-v5.2-integrale-fr.md)) is the canonical reference and prevails in case of contradiction
 5. **[CIP-Core-v5.2-en.md](https://github.com/meunier-jc/authentic-fluency/blob/main/CIP-Core-v5.2-en.md)** — The current compact English activation version
 6. **This file** — Lineage, sources, and prior work
 7. **[Human-AI-Moral-Contract](https://github.com/meunier-jc/Human-AI-Moral-Contract)** — The full v1.x / v2.x archive for deeper traceability

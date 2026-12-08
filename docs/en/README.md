@@ -4,7 +4,7 @@ This section contains the English technical documentation for the `authentic-flu
 
 ## Canonical framework
 
-- [Collaborative Integrity Pact v5.2](../../CIP-v5.2-integral-en.md) — canonical full text.
+- [Collaborative Integrity Pact v5.2](../../CIP-v5.2-integral-en.md) — English full text. The [French full text](../../CIP-v5.2-integrale-fr.md) is the canonical reference and takes precedence in case of contradiction.
 - [CIP Core v5.2](../../CIP-Core-v5.2-en.md) — compact activation text.
 - [Qualitative Fluency Law](../../qualitative-fluency-law.md) — foundational principle.
 - [Version history](../../CHANGELOG.md) — release lineage and change record.
@@ -22,4 +22,4 @@ Public technical documentation distinguishes direct evidence, author declaration
 
 ## Language policy
 
-The public and technical layer is maintained in English. French source reports and audit records are kept separately under [`docs/fr/`](../fr/). Translations must identify their source and must never overwrite an original document.
+The public and technical layer is maintained in English. This access-language policy does not determine interpretative authority: in case of contradiction between the English and French full texts, the French full text ([`CIP-v5.2-integrale-fr.md`](../../CIP-v5.2-integrale-fr.md)) prevails. French source reports and audit records are kept separately under [`docs/fr/`](../fr/). Translations must identify their source and must never overwrite an original document.
