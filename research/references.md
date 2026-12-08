@@ -80,7 +80,7 @@ Version dates follow the metadata of each CIP file concerned (author's rule, Oct
 | **v4.4.1** | July 2026 | Intermediate version; no file preserved in the repositories, month provided by the author | — |
 | **v5.0** | July 2026 | Historical canonical full reference version; CIP-Core; QMR; C1–C4 credibility architecture; single self-check; strengthened human counter-scrutiny | [../archives/cip/v5.0/CIP-v5.0.md](../archives/cip/v5.0/CIP-v5.0.md) |
 | **v5.1** | August 2026 | Historical canonical French full text and Core; consolidated provenance, versioning and evidence qualifications | [../archives/cip/v5.1/CIP-v5.1.md](../archives/cip/v5.1/CIP-v5.1.md) |
-| **v5.2** | September 2026 | Current full text and Core in French (canonical reference) and English; harmonized terminology and release lineage | [CIP-v5.2-integral-en.md](https://github.com/meunier-jc/authentic-fluency/blob/main/CIP-v5.2-integral-en.md) · [CIP-v5.2-integrale-fr.md](https://github.com/meunier-jc/authentic-fluency/blob/main/CIP-v5.2-integrale-fr.md) |
+| **v5.2** | September 2026 | Current full texts in French (canonical reference) and English; compact CIP-Core activation forms in French and English; harmonized terminology and release lineage | [CIP-v5.2-integral-en.md](https://github.com/meunier-jc/authentic-fluency/blob/main/CIP-v5.2-integral-en.md) · [CIP-v5.2-integrale-fr.md](https://github.com/meunier-jc/authentic-fluency/blob/main/CIP-v5.2-integrale-fr.md) |
 
 ### What changed between v2.x and v3.x — and why
 
